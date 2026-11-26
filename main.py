@@ -5,6 +5,8 @@ The worst pickup line an AI could plausibly deliver: flat, over-
 helpful, faintly ominous -- it has read your entire chat history, and
 it would still swipe right. The joke sits in the failure.
 
+Flat, over-helpful, faintly ominous: the line works because it sounds like a machine that means every word of it.
+
 Writes the line to entry.txt in the output directory, taken from
 MAKEFUN_OUTPUT_DIR (default /output) or from the first argument.
 """
